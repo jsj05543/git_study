@@ -1,4 +1,4 @@
-### 必要ライブラリをインストール 
+### 必要ライブラリをインストール一覧
 ```
 !pip install numpy
 !pip install pandas
